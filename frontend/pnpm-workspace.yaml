@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@expo/metro-config@57.0.6'
